@@ -7,6 +7,8 @@
 
 Obj 2: There was a delay in making sure everyone understood how to connect the repository to their local repository. It was difficult to make sure everyone knew how to branch out from the tea branch, create changes, and create pull request to merge to the master branch, because we are not familiar with Github.
 
+Our solution was to practice using Github to collaborate and familiarise ourselves with the workflow and features.
+
 ### Progress:
 
 1. On Friday (15/05/2020) our team met virtually to discuss and design the flow of the program and make sure everyone is up to date and knows what they have to do and how the program will function. The completed flowchart:
