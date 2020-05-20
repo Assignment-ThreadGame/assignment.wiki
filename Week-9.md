@@ -1,0 +1,14 @@
+### Objectives:
+
+1. Prepare for interim assessment
+2. Begin developing according to program design
+
+### Issues:
+
+Obj 2: The concurrency that will be implemented is not decided yet, and further research and study is needed to implement multithreading into the program as our grasp of concurrency is not sufficient yet.
+
+### Progress:
+
+1. The materials in the wiki are updated according to rubric, and video is prepared to present: [Video]()
+
+2. The classes for the program are being identified and created and the ways to implement concurrency in the program is being studied.
