@@ -9,6 +9,6 @@ Obj 2: The concurrency that will be implemented is not confirmed yet, we have us
 
 ### Progress:
 
-1. The materials in the wiki are updated according to rubric, and video is prepared to present: [Video]()
+1. The materials in the wiki are updated according to rubric, and video is prepared to present: [Video](https://drive.google.com/open?id=1upyGyeZbgmriP_Wrd4suI5jJTzCGNIMs)
 
 2. The classes for the program are being identified and created and the ways to implement concurrency in the program is being studied.
