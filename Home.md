@@ -1,3 +1,26 @@
 Welcome to the assignment wiki!
 
 All linked materials are available here: [Google Drive](https://drive.google.com/open?id=1z92Mo-YVoDh9DKs2Nl74Fa_r7CVK1QFc)
+
+## Weekly progress
+
+(Week 7)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7]
+(Week 8)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8]
+(Week 9)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9]
+(Week 10)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10]
+
+## Overall progress
+
+### Group memebers and responsibility:
+
+//table
+
+### Project plan progress:
+
+//table
+
+### Development tools:
+
+//table
+
+### Issues encountered:
