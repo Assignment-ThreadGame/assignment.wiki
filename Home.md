@@ -4,10 +4,10 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 
 ## Weekly progress
 
-(Week 7)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7]
-(Week 8)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8]
-(Week 9)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9]
-(Week 10)[https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10]
+[Week 7](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7)
+[Week 8](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8)
+[Week 9](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9)
+[Week 10](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10)
 
 ## Overall progress
 
