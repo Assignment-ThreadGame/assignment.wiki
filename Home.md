@@ -22,7 +22,7 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 | Group formation | / |  |  |  |  |  |  |  |  |
 | Assign responsibility |  | / |  |  |  |  |  |  |  |
 | Select development tools |  | / |  |  |  |  |  |  |  |
-| Design game |  |  | / | / | / | / |  |  |  |
+| Design game |  |  | / | / | / |  |  |  |  |
 | Develop game and logic |  |  |  | / |  |  |  |  |  |
 | Update wiki | / | / | / | / |  |  |  |  |  |
 
