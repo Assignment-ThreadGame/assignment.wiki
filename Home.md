@@ -16,9 +16,12 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 
 ## Overall progress
 
-### Group memebers and responsibility:
+### Group members and responsibility:
 
-//table
+| Matric Number | Name | Responsibility |
+| --- | --- | --- |
+| 17108122/2 | Sarah Syazwina M. Rozaidi | *Group leader * |
+| git diff | Show file differences that haven't been staged | Sarah Syazwina M. Rozaidi |
 
 ### Project plan progress:
 
