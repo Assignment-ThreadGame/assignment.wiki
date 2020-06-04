@@ -23,7 +23,7 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 | Assign responsibility |  | / |  |  |  |  |  |  |  |
 | Select development tools |  | / |  |  |  |  |  |  |  |
 | Design game |  |  | / | / | / |  |  |  |  |
-| Develop game and logic |  |  |  | / |  |  |  |  |  |
+| Develop game and logic |  |  |  | / | / |  |  |  |  |
 | Update wiki | / | / | / | / |  |  |  |  |  |
 
 
