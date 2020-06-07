@@ -8,4 +8,4 @@
 
 ### Progress:
 
-1. Members responsible for developing the program start to commit and merge their changes to the master branch.
+1. Members responsible for developing the program start to commit and merge their changes to their branch.
