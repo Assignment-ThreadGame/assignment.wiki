@@ -1,6 +1,6 @@
 ### Objectives:
 
-1. Start developing program
+1. Develop program according to program design
 
 ### Issues:
 
