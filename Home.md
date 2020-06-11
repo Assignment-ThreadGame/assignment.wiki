@@ -17,14 +17,14 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 
 ## Project plan progress:
 
-| Activity | [Week 6](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-6) | [Week 7](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7) | [Week 8](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8) | [Week 9](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9) | [Week 10](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10) | [Week 11](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-11) | Week 12 | Week 13 | Week 14 |
+| Activity | [Week 6](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-6) | [Week 7](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7) | [Week 8](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8) | [Week 9](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9) | [Week 10](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10) | [Week 11](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-11) | [Week 12](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-12) | Week 13 | Week 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Group formation | / |  |  |  |  |  |  |  |  |
 | Assign responsibility |  | / |  |  |  |  |  |  |  |
 | Select development tools |  | / |  |  |  |  |  |  |  |
 | Design game |  |  | / | / | / |  |  |  |  |
-| Develop game and logic |  |  |  | / | / | / |  |  |  |
-| Update wiki | / | / | / | / | / | / |  |  |  |
+| Develop game and logic |  |  |  | / | / | / | / |  |  |
+| Update wiki | / | / | / | / | / | / | / |  |  |
 
 
 ## Development tools:
