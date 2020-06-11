@@ -4,7 +4,9 @@
 
 ### Issues:
 
-1.
+| Issue | Solution |
+| --- | --- |
+|  |  |
 
 ### Progress:
 
