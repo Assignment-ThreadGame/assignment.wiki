@@ -1,11 +1,13 @@
 ### Objectives:
 
-1. 
+1. Develop program according to program design.
 
 ### Issues:
 
-1.
+| Issue | Solution |
+| --- | --- |
+|  |  |
 
 ### Progress:
 
-1.
+1. Members develop program according to program design.
