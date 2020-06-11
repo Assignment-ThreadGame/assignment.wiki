@@ -41,6 +41,7 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 | --- | --- |
 | Use of the collaboration tool was poor because members are not familiar with Github | Members practiced using Github by cloning the repository, making their own branches and trying to commit changes to the master branch |
 | Not sure what type of concurrency to implement in the program | Use synchronize as a placeholder for the time being and study concurrency approaches we can use as we develop |
+| Prevent other threads from creating edges while an edge is being created | Use ReentrantLock so only one thread can create an edge at a time |
 
 
 ## Project design:
