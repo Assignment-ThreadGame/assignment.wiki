@@ -6,7 +6,7 @@
 
 | Issue | Solution |
 | --- | --- |
-|  |  |
+| Prevent other threads from creating edges while an edge is being created | Use ReentrantLock so only one thread can create an edge at a time |
 
 ### Progress:
 
