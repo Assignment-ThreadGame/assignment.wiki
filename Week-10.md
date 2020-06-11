@@ -6,7 +6,7 @@
 
 | Issue | Solution |
 | --- | --- |
-|  |  |
+| Manage threads created | Use ExecutorService and create a fixed thread pool for the user specified number of threads |
 
 ### Progress:
 
