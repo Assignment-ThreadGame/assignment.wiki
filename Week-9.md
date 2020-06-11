@@ -5,7 +5,9 @@
 
 ### Issues:
 
-Obj 2: The concurrency that will be implemented is not confirmed yet, we have used synchronise as a placeholder in the program design, and further research and study is needed to implement multithreading into the program as our grasp of concurrency is not sufficient yet.
+| Issue | Solution |
+| --- | --- |
+| The concurrency that will be implemented is not confirmed yet | used synchronise as a placeholder in the program design, and further research and study is needed to implement multithreading into the program as our grasp of concurrency is not sufficient yet |
 
 ### Progress:
 
