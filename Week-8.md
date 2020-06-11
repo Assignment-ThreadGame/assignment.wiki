@@ -6,7 +6,7 @@
 ### Issues:
 | Issue | Solution |
 | --- | --- |
-| There was a delay in making sure everyone understood how to connect the repository to their local repository. It was difficult to make sure everyone knew how to branch out from the tea branch, create changes, and create pull request to merge to the master branch, because we are not familiar with Github. | Practice using Github to collaborate and familiarise ourselves with the workflow and features. |
+| There was a delay in making sure everyone understood how to connect the repository to their local repository. It was difficult to make sure everyone knew how to branch out from the tea branch, create changes, and create pull request to merge to the master branch, because we are not familiar with Github | Practice using Github to collaborate and familiarise ourselves with the workflow and features |
 
 ### Progress:
 
