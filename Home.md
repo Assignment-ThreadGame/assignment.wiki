@@ -12,13 +12,17 @@ Weeks 6, 7, and 8 progress can be seen below in Section: [Project plan progress]
 
 ## Interim Assessment 2
 
-The materials in the wiki are updated according to rubric, and videos of the overall developement progress is prepared by: 
+The materials in the wiki are updated according to rubric, and videos of the overall developement progress is prepared by:
 
-[Yasmin]() ()
+[Peiling pt 1](https://drive.google.com/file/d/1MFwvM_Fk74JJtAK-D-cNkyEZk9-g7qjr/view?usp=sharing) [Peiling pt 2](https://drive.google.com/file/d/1kb3GLtDahT9B3JZ5gwxTuqwMh8DKU5zQ/view?usp=sharing) (demo of game visualisation progress)
 
-[Peiling]() ()
+[Sarah](https://drive.google.com/file/d/1DOX2s9De2EPq5ky32zbZczD6RiLLr-6v/view?usp=sharing) (demo of game logic development progress without visualisation)
 
-[Sarah](https://drive.google.com/file/d/1DOX2s9De2EPq5ky32zbZczD6RiLLr-6v/view?usp=sharing) (game development progress without visualisation)
+
+[Yasmin](https://drive.google.com/file/d/14mWWxiANLWTsJGwq8o0ZXN8uqwqY2ivC/view?usp=sharing) (alternate branch visualisation progress)
+
+
+[Compiled video](https://drive.google.com/file/d/10WNPy99I_F0UZ3Su3yvUaT4Ka4EWr6qB/view?usp=sharing)
 
 Weeks 9, 10, 11, and 12 progress can be seen below in Section: [Project plan progress](https://github.com/Assignment-ThreadGame/assignment/wiki#project-plan-progress).
 
