@@ -4,6 +4,22 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 
 # Overall progress
 
+## Interim Assessment 1
+
+The materials in the wiki are updated according to rubric, and video is prepared to present: [Video](https://drive.google.com/open?id=1upyGyeZbgmriP_Wrd4suI5jJTzCGNIMs)
+
+Weeks 6, 7, and 8 progress can be seen below in Section: Project plan progress.
+
+## Interim Assessment 2
+
+The materials in the wiki are updated according to rubric, and videos of the overall developement progress is prepared by: 
+
+[Yasmin]()
+[Peiling]()
+[Sarah]()
+
+Weeks 9, 10, 11, and 12 progress can be seen below in Section: Project plan progress.
+
 ## Group members and responsibility:
 
 | Matric Number | Name | Responsibility |
