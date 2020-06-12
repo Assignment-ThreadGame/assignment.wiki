@@ -6,7 +6,7 @@
 
 | Issue | Solution |
 | --- | --- |
-| Prevent other threads from creating edges while an edge is being created | Use ReentrantLock so only one thread can create an edge at a time |
+| Store Point objects | Store each Point object in an ArrayList because they are dynamic and resizable, have indexes so that an element at a certain position can be retrieved, and they can store any object |
 
 ### Progress:
 
