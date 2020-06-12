@@ -8,7 +8,7 @@ All linked materials are available here: [Google Drive](https://drive.google.com
 
 The materials in the wiki are updated according to rubric, and video is prepared to present: [Video](https://drive.google.com/open?id=1upyGyeZbgmriP_Wrd4suI5jJTzCGNIMs)
 
-Weeks 6, 7, and 8 progress can be seen below in Section: Project plan progress.
+Weeks 6, 7, and 8 progress can be seen below in Section: [Project plan progress](https://github.com/Assignment-ThreadGame/assignment/wiki#project-plan-progress). Detailed weekly progress can be found in the respective week's page.
 
 ## Interim Assessment 2
 
@@ -18,7 +18,7 @@ The materials in the wiki are updated according to rubric, and videos of the ove
 [Peiling]()
 [Sarah]()
 
-Weeks 9, 10, 11, and 12 progress can be seen below in Section: Project plan progress.
+Weeks 9, 10, 11, and 12 progress can be seen below in Section: [Project plan progress](https://github.com/Assignment-ThreadGame/assignment/wiki#project-plan-progress).
 
 ## Group members and responsibility:
 
