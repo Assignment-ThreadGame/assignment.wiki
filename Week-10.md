@@ -14,8 +14,8 @@
 
 | Matric Number | Name | Responsibility | Progress |
 | --- | --- | --- | --- |
-| 17108122/2 | Sarah Syazwina M. Rozaidi | Group leader, design program, develop program, test interface | Create classes and methods according to program design to accept user input, start threads according to user input |
-| 17082972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface |  |
-| 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |  |
-| 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program |  |
-| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface |  |
+| 17108122/2 | Sarah Syazwina M. Rozaidi | Group leader, design program, develop program, test interface | Create own branch. Create classes and methods according to program design to accept user input, start threads according to user input |
+| 17082972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface | Create own branch. |
+| 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program | Create own branch. |
+| 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program | Create own branch. |
+| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface | Create own branch. |
