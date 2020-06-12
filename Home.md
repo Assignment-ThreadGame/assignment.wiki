@@ -15,7 +15,9 @@ Weeks 6, 7, and 8 progress can be seen below in Section: [Project plan progress]
 The materials in the wiki are updated according to rubric, and videos of the overall developement progress is prepared by: 
 
 [Yasmin]() ()
+
 [Peiling]() ()
+
 [Sarah](https://drive.google.com/file/d/1DOX2s9De2EPq5ky32zbZczD6RiLLr-6v/view?usp=sharing) (game development progress without visualisation)
 
 Weeks 9, 10, 11, and 12 progress can be seen below in Section: [Project plan progress](https://github.com/Assignment-ThreadGame/assignment/wiki#project-plan-progress).
