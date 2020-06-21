@@ -41,14 +41,14 @@ Weeks 9, 10, 11, and 12 progress can be seen below in Section: [Project plan pro
 
 Detailed weekly progress can be found in the respective week's page, click on the link to go to the page.
 
-| Activity | [Week 6](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-6) | [Week 7](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7) | [Week 8](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8) | [Week 9](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9) | [Week 10](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10) | [Week 11](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-11) | [Week 12](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-12) | [Week 13](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-13) | Week 14 |
+| Activity | [Week 6](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-6) | [Week 7](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-7) | [Week 8](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-8) | [Week 9](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-9) | [Week 10](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-10) | [Week 11](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-11) | [Week 12](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-12) | [Week 13](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-13) | [Week 14](https://github.com/Assignment-ThreadGame/assignment/wiki/Week-14) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Group formation | / |  |  |  |  |  |  |  |  |
 | Assign responsibility |  | / |  |  |  |  |  |  |  |
 | Select development tools |  | / |  |  |  |  |  |  |  |
 | Design game |  |  | / | / | / |  |  |  |  |
-| Develop game and logic |  |  |  | / | / | / | / | / |  |
-| Update wiki | / | / | / | / | / | / | / | / |  |
+| Develop game and logic |  |  |  | / | / | / | / | / | / |
+| Update wiki | / | / | / | / | / | / | / | / | / |
 
 
 ## Development tools:
