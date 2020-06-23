@@ -6,7 +6,7 @@
 
 | Issue | Solution |
 | --- | --- |
-| Lines all in one color | Assign each thread one color and print lines according to thread color |
+| Lines all in one color | Modify class Lines to store color and line2d object for each edge so paintComponent can lookup the line2d object's color to draw |
 
 ### Progress:
 
