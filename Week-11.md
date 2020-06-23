@@ -18,4 +18,4 @@
 | 17082972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface | Pop out panel window to prompt input from the user |
 | 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |  Connecting points to form a line and join points to create edges|
 | 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program | Adding multithreading into the program, which will generate the points depending on the number of threads |
-| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface |  |
+| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface | Randomized point, create arraylist to store coordinates, create threads, try to implement multithreading|
