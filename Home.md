@@ -27,9 +27,19 @@ The materials in the wiki are updated according to rubric, and videos of the ove
 Weeks 9, 10, 11, and 12 progress can be seen below in Section: [Project plan progress](https://github.com/Assignment-ThreadGame/assignment/wiki#project-plan-progress).
 
 ## Final Assessment
-The materials in the wiki and repository are updated according to rubric, and videos of the overall developement progress is prepared by:
+The materials in the wiki and repository are updated according to rubric, and videos are linked below:
 
-//
+### Demo
+
+[Full Demo]()
+
+### Reflection
+
+[Sarah]()
+[Yasmin]()
+[Hanna]()
+[Peiling]()
+[Valerie]()
 
 ## Group members and responsibility:
 
