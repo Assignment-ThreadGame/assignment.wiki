@@ -92,3 +92,33 @@ Detailed weekly progress can be found in the respective week's page, click on th
 ## Algorithms:
 
 ### Calculating possible edges
+
+The number of possible edges (when the threads should stop trying to create edges if the number of edges has reached this number) = The number of points / 2
+
+### Random point generation
+
+Steps:
+1. Generate two points with two random floating point numbers as coordinates
+2. Check arraylist of Point objects for points that match either of the two points
+3. If there is a match, generate new points
+4. Else save the points and keep going until number of points reaches n
+
+### Color assignation
+
+Steps:
+1. Get the thread number
+2. Decrement thread number by 1 and set as index
+3. Get color object or string at index and set the color for the text or line
+4. If the index is larger than the array than set to black
+
+### Add edges
+
+Steps:
+1. Thread acquires the resource (method addEdge)
+2. Lock the resource for other threads, other threads must wait for a turn
+3. Check if there are still possible edges
+4. If1 yes, pick two random points from the arraylist
+5. Check if either point belongs to an edge
+6. If2 yes, set as failure
+7. Else2, create edge and set as success
+8. Else1, tell thread to end game
