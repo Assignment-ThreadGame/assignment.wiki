@@ -37,7 +37,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 
 [Sarah](https://drive.google.com/file/d/1RA2Ht3sbx9heKaWDaw1jZP_ZsbNI8vuN/view?usp=sharing)
 
-[Yasmin]()
+[Yasmin](https://drive.google.com/file/d/140ATjLUH31jJCdmbm_S2b1vQiJjZ_X8v/view?usp=sharing)
 
 [Hanna]()
 
