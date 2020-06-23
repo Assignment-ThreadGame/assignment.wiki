@@ -18,4 +18,4 @@
 | 17087972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface | Managed to draw points on the panel for each time points are generated. |
 | 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |  Managed to connect the points and generate a line for connecting between two points.|
 | 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program | Testing is done on the program for any errors. The initial design of the line class has also been made to create a base idea on how the line looks like when drawn into the GUI |
-| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface |  |
+| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface | create ReentrantLock class, exploring a different way to implement multithreading, try locking an index of the arraylist, continue implementing multithreading |
