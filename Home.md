@@ -68,7 +68,7 @@ Detailed weekly progress can be found in the respective week's page, click on th
 | Store Point objects | Store each Point object in an ArrayList because they are dynamic and resizable, have indexes so that an element at a certain position can be retrieved, and they can store any object |
 | Prevent other threads from creating edges while an edge is being created | Use ReentrantLock so only one thread can create an edge at a time |
 | Manage threads created | Use ExecutorService and create a fixed thread pool for the user specified number of threads |
-| Lines all in one color | Assign each thread one color and print lines according to thread color |
+| Lines all in one color | Modify class Lines to store color and line2d object for each edge so paintComponent can lookup the line2d object's color to draw |
 
 
 ## Project design:
