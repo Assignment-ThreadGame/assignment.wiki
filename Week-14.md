@@ -18,4 +18,4 @@
 | 17087972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface | Test design program. |
 | 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |  Test design program|
 | 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program | Test design program |
-| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface | Test design program,contribute some ideas on how to set color to edges formed |
+| 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface | Test design program, contribute some ideas on how to set color to edges formed |
