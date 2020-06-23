@@ -31,7 +31,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 
 ### Demo
 
-[Full Demo]()
+[Full Demo](https://drive.google.com/file/d/1gTPvzccNGxsmFOnOapXJyxFANEZ6_sAL/view?usp=sharing)
 
 ### Reflection
 
@@ -41,7 +41,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 
 [Hanna](https://drive.google.com/file/d/1q3LQI-E3kVRxQB_Ju15Zyrq_Zhm6gr_H/view?usp=sharing)
 
-[Peiling]()
+[Peiling](https://drive.google.com/file/d/1rSQ3XO19ZWyAJ0QyjlZq-342rmXjLTeb/view?usp=sharing)
 
 [Valerie]()
 
