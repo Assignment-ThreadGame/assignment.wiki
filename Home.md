@@ -43,7 +43,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 
 [Peiling](https://drive.google.com/file/d/1rSQ3XO19ZWyAJ0QyjlZq-342rmXjLTeb/view?usp=sharing)
 
-[Valerie]()
+[Valerie](https://drive.google.com/file/d/11yvTdcuEDaYorZj1yFcAALYsVGMYd_28/view?usp=sharing)
 
 ## Group members and responsibility:
 
