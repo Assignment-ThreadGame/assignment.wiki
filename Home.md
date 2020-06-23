@@ -50,7 +50,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 | Matric Number | Name | Responsibility |
 | --- | --- | --- |
 | 17108122/2 | Sarah Syazwina M. Rozaidi | Group leader, design program, develop program, test interface |
-| 17082972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface |
+| 17087972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface |
 | 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |
 | 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program |
 | 17175453/1 | Valerie Tay Siew Ling | Design program, develop program, test interface |
