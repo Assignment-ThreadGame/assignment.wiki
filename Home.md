@@ -88,3 +88,7 @@ Detailed weekly progress can be found in the respective week's page, click on th
 
 ## Project design:
 ![Design](https://github.com/Assignment-ThreadGame/assignment/blob/master/Images/Flowchart%20Diagram.png)
+
+## Algorithms:
+
+### Calculating possible edges
