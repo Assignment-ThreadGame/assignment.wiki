@@ -35,7 +35,7 @@ The materials in the wiki and repository are updated according to rubric, and vi
 
 ### Reflection
 
-[Sarah]()
+[Sarah](https://drive.google.com/file/d/1RA2Ht3sbx9heKaWDaw1jZP_ZsbNI8vuN/view?usp=sharing)
 
 [Yasmin]()
 
