@@ -6,7 +6,7 @@
 
 | Issue | Solution |
 | --- | --- |
-|  |  |
+| Lines all in one color | Assign each thread one color and print lines according to thread color |
 
 ### Progress:
 
@@ -14,7 +14,7 @@
 
 | Matric Number | Name | Responsibility | Progress |
 | --- | --- | --- | --- |
-| 17108122/2 | Sarah Syazwina M. Rozaidi | Group leader, design program, develop program, test interface | Test user interface. |
+| 17108122/2 | Sarah Syazwina M. Rozaidi | Group leader, design program, develop program, test interface | Test user interface, display lines with correct coordinates, and in different colors |
 | 17087972/2 | Hanna Yasmin Nik Mohd Hasyudeen | Design user interface, develop user interface | Test design program. |
 | 17068566/1 | Ong Pei Ling | Design user interface, develop user interface, test program |  Test design program|
 | 17129673/2 | Yasmin Amani Binti Basiran | Design program, develop program | Test design program |
