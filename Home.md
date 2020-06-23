@@ -36,9 +36,13 @@ The materials in the wiki and repository are updated according to rubric, and vi
 ### Reflection
 
 [Sarah]()
+
 [Yasmin]()
+
 [Hanna]()
+
 [Peiling]()
+
 [Valerie]()
 
 ## Group members and responsibility:
